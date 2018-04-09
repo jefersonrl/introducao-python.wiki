@@ -31,6 +31,6 @@ Verifique se os valores **C:\Python34** e **C:\Python34\Scripts** existem no cam
 
 # Instalando o PIP
 
-Acesse o **cmd** e digite o seguinte comando: **python -m ensurepip**
+Para instalar os pacotes do python é necessário que você tenha o pip instalado no sistema, sendo assim, acesse o **cmd** e digite o seguinte comando: **python -m ensurepip**
 
 Após a realização do comando anterior digite o seguinte comando: **python -m ensurepip --upgrade**
