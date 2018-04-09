@@ -11,7 +11,7 @@ Dê um clique com o botão direito em cima do meu computador e acesse o item **P
 <img src="https://github.com/jefersonrl/introducao-python/blob/primeiroPrograma/primeiroPrograma/imgs/path-01.png">
 
 Após o clique acesse **Configurações avançadas do sistema**
-<img src="https://github.com/jefersonrl/introducao-python/blob/primeiroPrograma/primeiroPrograma/imgs/path-02.png">
+<center><img src="https://github.com/jefersonrl/introducao-python/blob/primeiroPrograma/primeiroPrograma/imgs/path-02.png"></center>
 <img src="https://github.com/jefersonrl/introducao-python/blob/primeiroPrograma/primeiroPrograma/imgs/path-03.png">
 <img src="https://github.com/jefersonrl/introducao-python/blob/primeiroPrograma/primeiroPrograma/imgs/path-04.png">
 <img src="https://github.com/jefersonrl/introducao-python/blob/primeiroPrograma/primeiroPrograma/imgs/path-05.png">
