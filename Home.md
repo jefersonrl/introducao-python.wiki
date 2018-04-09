@@ -1,1 +1,1 @@
-![](/imgs/python.png)
+<img src="/imgs/python.png">
