@@ -27,4 +27,4 @@ Dê um clique duplo sobre o item **PATH**
 <img src="https://github.com/jefersonrl/introducao-python/blob/primeiroPrograma/primeiroPrograma/imgs/path-04.png">
 
 
-Verifique se os valores C:\Python34 e C:\Python34\Scripts existem no campo de valor da variável, caso não exista adicione ao final dos valores separando cada valor com ;
+Verifique se os valores **C:\Python34** e **C:\Python34\Scripts** existem no campo de valor da variável, caso não exista adicione ao final dos valores separando cada valor com ;
