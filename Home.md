@@ -1,1 +1,1 @@
-<img src="/imgs/python.png">
+<img src="introducao-python/imgs/python.png">
