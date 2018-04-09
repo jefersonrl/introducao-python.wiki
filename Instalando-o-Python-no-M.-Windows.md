@@ -11,8 +11,13 @@ Dê um clique com o botão direito em cima do meu computador e acesse o item **P
 <img src="https://github.com/jefersonrl/introducao-python/blob/primeiroPrograma/primeiroPrograma/imgs/path-01.png">
 
 Após o clique acesse **Configurações avançadas do sistema**
-<p aligin="center"><img src="https://github.com/jefersonrl/introducao-python/blob/primeiroPrograma/primeiroPrograma/imgs/path-02.png"></p>
+<img src="https://github.com/jefersonrl/introducao-python/blob/primeiroPrograma/primeiroPrograma/imgs/path-02.png">
 
+Clique em **Variáveis de Ambiente**
 <img src="https://github.com/jefersonrl/introducao-python/blob/primeiroPrograma/primeiroPrograma/imgs/path-03.png">
+
+Dê um clique duplo sobre o item **PATH**
 <img src="https://github.com/jefersonrl/introducao-python/blob/primeiroPrograma/primeiroPrograma/imgs/path-04.png">
+
+
 <img src="https://github.com/jefersonrl/introducao-python/blob/primeiroPrograma/primeiroPrograma/imgs/path-05.png">
