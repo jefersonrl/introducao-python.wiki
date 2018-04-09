@@ -28,3 +28,7 @@ Dê um clique duplo sobre o item **PATH**
 
 
 Verifique se os valores **C:\Python34** e **C:\Python34\Scripts** existem no campo de valor da variável, caso não exista adicione ao final dos valores separando cada valor com ;
+
+# Instalando o PIP
+
+Acesse o **cmd** e digite o seguinte comando: **python -m ensurepip**
