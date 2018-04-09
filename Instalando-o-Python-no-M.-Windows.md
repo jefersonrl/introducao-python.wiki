@@ -19,5 +19,4 @@ Clique em **Variáveis de Ambiente**
 Dê um clique duplo sobre o item **PATH**
 <img src="https://github.com/jefersonrl/introducao-python/blob/primeiroPrograma/primeiroPrograma/imgs/path-04.png">
 
-
 <img src="https://github.com/jefersonrl/introducao-python/blob/primeiroPrograma/primeiroPrograma/imgs/path-05.png">
