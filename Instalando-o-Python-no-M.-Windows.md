@@ -10,7 +10,7 @@ Você deverá configurar o PATH no sistema operacional para utilizar o Python de
 Dê um clique com o botão direito em cima do meu computador e acesse o item **Propriedades**, você encontrará a seguinte janela:
 <img src="https://github.com/jefersonrl/introducao-python/blob/primeiroPrograma/primeiroPrograma/imgs/path-01.png">
 
-Clique em **Configurações avançadas do sistema**
+Após o clique acesse **Configurações avançadas do sistema**
 <img src="https://github.com/jefersonrl/introducao-python/blob/primeiroPrograma/primeiroPrograma/imgs/path-02.png">
 <img src="https://github.com/jefersonrl/introducao-python/blob/primeiroPrograma/primeiroPrograma/imgs/path-03.png">
 <img src="https://github.com/jefersonrl/introducao-python/blob/primeiroPrograma/primeiroPrograma/imgs/path-04.png">
