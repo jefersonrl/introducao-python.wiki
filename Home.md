@@ -1,1 +1,1 @@
-![](primeiroPrograma/imgs/python.png)
+![](imgs/python.png)
